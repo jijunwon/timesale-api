@@ -1,6 +1,6 @@
-# crew-api
+# timesale-api
 
-Linux(WSL) 환경에서 개발하는 Spring Boot 백엔드 API입니다.
+Linux(WSL) 환경에서 개발하는 Spring Boot 타임세일 쇼핑몰 API입니다.
 
 ## Stack
 
@@ -35,7 +35,7 @@ docker compose up -d
 ## Project layout
 
 ```
-src/main/java/com/junwon/crew/   # application code
-src/main/resources/              # application.properties, static, templates
-src/test/java/                   # tests
+src/main/java/com/junwon/timesale/   # application code
+src/main/resources/                  # application.properties, static, templates
+src/test/java/                       # tests
 ```

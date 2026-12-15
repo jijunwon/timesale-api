@@ -1,4 +1,4 @@
-# Project
+# timesale-api
 
 타임세일(한정특가) 쇼핑몰 REST API — 백엔드 학습용.
 

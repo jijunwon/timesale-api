@@ -1,10 +1,10 @@
-package com.junwon.crew;
+package com.junwon.timesale;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class CrewApiApplicationTests {
+class TimesaleApiApplicationTests {
 
 	@Test
 	void contextLoads() {
