@@ -2,12 +2,12 @@
 
 지금 당장 해야 할 것만 적는다. (전체 순서는 [ROADMAP.md](ROADMAP.md))
 
-## 현재 단계: 1. 기반
+## 현재 단계: 2. 상품 CRUD
 
-- [ ] Postgres 컨테이너 실행 확인 (`~/backend-lab`, `docker compose up -d`)
-- [ ] `application.properties` → `application.yml` 전환
-- [ ] DB 연결 설정 (`localhost:5432`, DB `appdb`, user `junwon`)
-- [ ] JPA 설정 (`ddl-auto`, `show-sql`)
-- [ ] Security 최소 설정 (전부 `permitAll`)
-- [ ] 패키지 구조 잡기 (`com.junwon.timesale` 하위)
-- [ ] `./mvnw spring-boot:run` 으로 기동 확인
+- [ ] `Product` 엔티티 만들기 (`product/domain`) — id, name, price, description, createdAt
+- [ ] `ProductRepository` 만들기 (`product/repository`, `JpaRepository`)
+- [ ] 요청/응답 DTO 만들기 + `@Valid` 검증 (name 필수, price 0 이상)
+- [ ] `ProductService` 만들기 (등록 / 조회 / 목록 / 수정 / 삭제)
+- [ ] `ProductController` 만들기 (`POST`, `GET`, `GET /{id}`, `PUT /{id}`, `DELETE /{id}`)
+- [ ] 없는 상품 조회 시 404 처리 (`common`에 예외 + 핸들러)
+- [ ] `curl` 로 등록 → 조회 → 수정 → 삭제 동작 확인

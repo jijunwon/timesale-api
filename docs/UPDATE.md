@@ -8,3 +8,8 @@
 - 프로젝트명 `crew-api` → `timesale-api` 변경 (패키지·앱명 포함)
 - `PROJECT.md`, `UPDATE.md`를 `docs/`로 이동
 - 개발 로드맵 정리: 기반 → 상품 → 타임세일 → 재고 → 주문 → 인증 (로그인 후순위)
+
+## 2026-12-16
+
+- 1단계 기반 완료: `application.yml` 전환, Postgres 연결, JPA 설정, Security `permitAll`, 패키지 구조, 기동 확인
+- 2단계 상품 CRUD 시작
