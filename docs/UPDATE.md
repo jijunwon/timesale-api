@@ -13,3 +13,7 @@
 
 - 1단계 기반 완료: `application.yml` 전환, Postgres 연결, JPA 설정, Security `permitAll`, 패키지 구조, 기동 확인
 - 2단계 상품 CRUD 시작
+
+## 2026-12-18
+
+- 상품 도메인 일부: Product 엔티티 / Repository / 요청·응답 DTO
