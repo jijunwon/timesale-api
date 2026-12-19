@@ -17,3 +17,7 @@
 ## 2026-12-18
 
 - 상품 도메인 일부: Product 엔티티 / Repository / 요청·응답 DTO
+
+## 2026-12-19
+
+- 상품 CRUD: ProductService / ProductController, 요청 DTO setter
