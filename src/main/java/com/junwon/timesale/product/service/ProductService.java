@@ -6,6 +6,7 @@ import com.junwon.timesale.product.dto.ProductResponse;
 import com.junwon.timesale.product.repository.ProductRepository;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
+import com.junwon.timesale.common.ProductNotFoundException;
 
 import java.util.List;
 
@@ -38,14 +39,14 @@ public class ProductService {
 
     public ProductResponse get(Long id) {
         Product product = productRepository.findById(id)
-            .orElseThrow(() -> new IllegalArgumentException("상품을 찾을 수 없습니다. id=" + id));
+            .orElseThrow(() -> new ProductNotFoundException(id));
         return ProductResponse.from(product);
     }
     
     @Transactional
     public ProductResponse update(Long id, ProductCreateRequest request) {
         Product product = productRepository.findById(id)
-            .orElseThrow(() -> new IllegalArgumentException("상품을 찾을 수 없습니다. id=" + id));
+            .orElseThrow(() -> new ProductNotFoundException(id));
         product.update(request.getName(), request.getPrice(), request.getDescription());
         return ProductResponse.from(product);
     }
@@ -53,7 +54,7 @@ public class ProductService {
     @Transactional
     public void delete(Long id) {
         if (!productRepository.existsById(id)) {
-            throw new IllegalArgumentException("상품을 찾을 수 없습니다. id=" + id);
+            throw new ProductNotFoundException(id);
         }
         productRepository.deleteById(id);
     }

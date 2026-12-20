@@ -21,3 +21,8 @@
 ## 2026-12-19
 
 - 상품 CRUD: ProductService / ProductController, 요청 DTO setter
+
+## 2026-12-20
+
+- 2단계 상품 CRUD 완료: 404 처리, curl로 등록·조회·수정·삭제 확인
+- 3단계 타임세일 시작
