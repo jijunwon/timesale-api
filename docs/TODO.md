@@ -7,7 +7,7 @@
 - [x] `timesale` 패키지 구조 잡기 (`domain`, `repository`, `dto`, `service`, `controller`)
 - [x] `TimeSale` 엔티티 만들기 — productId, salePrice, startAt, endAt
 - [x] `TimeSaleRepository` 만들기
-- [ ] 요청/응답 DTO + 검증 (salePrice 0 이상, startAt < endAt)
+- [x] 요청/응답 DTO + 검증 (salePrice 0 이상, startAt < endAt)
 - [ ] `TimeSaleService` 만들기 (등록 / 조회 / 목록 / 진행 중 목록)
 - [ ] `TimeSaleController` 만들기
 - [ ] 없는 상품·타임세일 404 처리
