@@ -15,4 +15,10 @@ public class GlobalExceptionHandler {
     public Map<String, String> handleProductNotFound(ProductNotFoundException e) {
         return Map.of("message", e.getMessage());
     }
+
+    @ExceptionHandler(TimeSaleNotFoundException.class)
+    @ResponseStatus(HttpStatus.NOT_FOUND)
+    public Map<String, String> handleTimeSaleNotFound(TimeSaleNotFoundException e) {
+        return Map.of("message", e.getMessage());
+    }
 }
